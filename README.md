@@ -14,7 +14,9 @@ simulations_analysis_SPaRKLE/
 
 ## 🚀 How to Upload Files from Your Computer
 
-There are two main ways to upload your files to this repository:
+**New to Git?** Check out the [Quick Start Guide](QUICK_START.md) for a simplified walkthrough.
+
+There are three main ways to upload your files to this repository:
 
 ### Method 1: Using Git Command Line (Recommended)
 
